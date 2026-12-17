@@ -1,0 +1,24 @@
+[project]
+name = "lawsikho-kdp"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Gourav Tailor", email = "gauravmanishtailor0@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "ebooklib>=0.21",
+    "groq>=1.7.0",
+    "pillow>=13.0.0",
+    "pymupdf>=2.2",
+    "python-dotenv>=1.2.4",
+    "streamlit>=1.68.0",
+]
+
+[project.scripts]
+lawsikho-kdp = "lawsikho_kdp:main"
+
+[build-system]
+requires = ["uv_build>=0.12.18,<0.13.0"]
+build-backend = "uv_build"
